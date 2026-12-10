@@ -28,4 +28,4 @@ developed using HTML5 and CSS3.
 4. View the website in your browser.
 
 ## Author
-Your Name
+Maneesha Rajeev
